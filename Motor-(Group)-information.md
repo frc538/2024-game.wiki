@@ -12,3 +12,4 @@
 | LCH-2 | LCH | Launches note | Must run the same speed. No inverse.|
 | TRP-1 | TRP | Moves the trap score mechanisum | |
 | TRP-2 | TRP | Turns the trap score mechanisum | Might be replaced with a servo |
+| LHC | LHC | Large hadron colider |
