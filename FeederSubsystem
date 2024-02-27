@@ -1,0 +1,38 @@
+## Feeder Subsystem
+
+### Motors
+
+- Intake
+- Stage
+
+### Actions
+
+#### Intake note
+##### Parameters
+- TBD
+##### Description
+Pulls in the note.
+
+#### Unload note
+##### Parameters
+- TBD
+##### Description
+Unloads / reject note.
+
+#### Feed note
+##### Parameters
+- TBD
+##### Description
+Takes the note up into the bot and holds it for the shooter.
+
+#### Reset note
+##### Parameters
+- TBD
+##### Description
+Moves the note out of the robot to the unloading area.
+
+#### Stop
+##### Parameters
+- TBD
+##### Description
+Stops all motion.

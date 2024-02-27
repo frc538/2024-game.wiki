@@ -1,0 +1,36 @@
+## Launch Subsystem
+
+### Motors
+- Shoot Bottom
+- Shoot Top
+
+###  Action
+#### Fire Trap
+##### Parameters
+- TBD
+##### Description
+Shoots with the configuration fitting for the trap.
+
+#### Fire Speaker
+##### Parameters
+- TBD
+##### Description
+Shoots with the configuration fitting for the speaker.
+
+#### Fire Amp
+##### Parammeters
+- TBD
+##### Description
+Shoots with the configuration fitting for the Amp.
+
+#### Reject
+##### Parameters
+- TBD
+##### Description
+Rotates backwards sending the note back to stage.
+
+#### Stop
+##### Parameters
+- TBD
+##### Description
+Stops all motions.
